@@ -1,0 +1,34 @@
+﻿@model List<mvcproject.Models.Employee>
+
+
+<html>
+    <head>
+        <title>Employess dashboard </title>
+    </head>
+    <body>
+        <table>
+            <thead>
+
+            <tr>
+                <th>Pid</th>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Address</th>
+            </tr>
+            </thead>
+    <tbody>
+            @foreach(var emp in Model)
+            {
+                <tr>
+                    <td>@emp.empid</td>
+                    <td>@emp.name</td>
+                    <td>@emp.address</td>
+                    <td>@emp.age</td>
+                </tr>
+            }
+            
+    </tbody>
+</table>
+
+    </body>
+</html>

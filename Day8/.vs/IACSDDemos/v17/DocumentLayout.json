@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CDAC_IACSD\\MS.Net\\Day8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DEDDA97F-DE97-4421-843E-D487F96BC3AC}|000DemoMVC\\000DemoMVC.csproj|d:\\cdac_iacsd\\ms.net\\day8\\000demomvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEDDA97F-DE97-4421-843E-D487F96BC3AC}|000DemoMVC\\000DemoMVC.csproj|solutionrelative:000demomvc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEDDA97F-DE97-4421-843E-D487F96BC3AC}|000DemoMVC\\000DemoMVC.csproj|d:\\cdac_iacsd\\ms.net\\day8\\000demomvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEDDA97F-DE97-4421-843E-D487F96BC3AC}|000DemoMVC\\000DemoMVC.csproj|solutionrelative:000demomvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Day8\\000DemoMVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "000DemoMVC\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Day8\\000DemoMVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "000DemoMVC\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:03:29.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Day8\\000DemoMVC\\Program.cs",
+              "RelativeDocumentMoniker": "000DemoMVC\\Program.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Day8\\000DemoMVC\\Program.cs",
+              "RelativeToolTip": "000DemoMVC\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T09:00:57.615Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

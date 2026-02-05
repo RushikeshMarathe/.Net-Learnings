@@ -1,0 +1,66 @@
+﻿@{
+    Layout = "~/Views/Shared/Master.cshtml";
+}
+
+
+<div>
+    <h1>Add New Student</h1>
+
+  <form method="post" action="/Home/Create">
+        <table class="table table-bordered">
+            <tbody>
+                <tr>
+                    <td><label for="Name">Name</label></td>
+                    <td><input type="text" name="Name" id="Name" /></td>  
+                    <td style="color:red">
+                        @Html.ValidationMessage("Name")
+                    </td>
+                </tr>
+
+                <br/>
+                <tr>
+                    <td>
+                        <label for="Email">Email</label>
+                    </td>
+                    <td>
+                        <input type="email" name="Email" id="Email" />
+                    </td>
+                    <td style="color:red">
+                        @Html.ValidationMessage("Email")
+                    </td>
+                </tr>
+
+                <tr>
+                    <td><label for="Age">Age</label></td>
+                    <td><input type="number" name="Age" id="Age" /></td>
+                   <td style="color:red">
+                        @Html.ValidationMessage("Age")
+                    </td> 
+                </tr>
+
+
+                <tr>
+                    <td> <label for="Address">Address</label></td>
+                    <td>
+                        <input type="text" name="Address" id="Address" />
+                    </td>
+                    <td style="color:red">
+                        @Html.ValidationMessage("Address")
+                    </td>
+                </tr>
+
+               
+
+                <tr>
+                    <td><input type="submit" name="submit"  class="btn btn-dark"/></td>
+                    
+                </tr>
+            </tbody>
+
+        </table>
+  </form>
+
+</div>
+<p class="alert-danger">
+    @ViewBag.Message
+</p>

@@ -1,0 +1,51 @@
+﻿@model List<Student.Models.Artist>;
+
+
+@{
+ 
+    Layout = "~/Views/Shared/Master.cshtml";
+}
+
+<div>
+
+    <a href="/Home/Create">Add New</a>
+    <br/>
+
+    <table border="1px solid black">
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Contact</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+           @foreach(var art in Model){
+
+            <tr>
+                <td>@art.No</td>
+                <td>@art.Name</td>
+                <td>@art.Email</td>
+                <td>@art.Contact</td>
+                <td>
+                    <a href="/Home/Edit/@art.No">Edit</a>
+                </td>
+
+                    <td>
+                        <a href="/Home/Delete/@art.No">Delete</a>
+                    </td>
+            </tr>
+
+            }
+            
+        </tbody>
+
+    </table>
+
+</div>
+
+
+

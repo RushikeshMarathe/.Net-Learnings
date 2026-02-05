@@ -1,0 +1,296 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|d:\\cdac_iacsd\\ms.net\\last day\\mvcdemo\\mvcdemo\\filters\\logfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|solutionrelative:mvcdemo\\filters\\logfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|d:\\cdac_iacsd\\ms.net\\last day\\mvcdemo\\mvcdemo\\logger\\filelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|solutionrelative:mvcdemo\\logger\\filelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|d:\\cdac_iacsd\\ms.net\\last day\\mvcdemo\\mvcdemo\\filters\\authfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|solutionrelative:mvcdemo\\filters\\authfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|d:\\cdac_iacsd\\ms.net\\last day\\mvcdemo\\mvcdemo\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|solutionrelative:mvcdemo\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|d:\\cdac_iacsd\\ms.net\\last day\\mvcdemo\\mvcdemo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|solutionrelative:mvcdemo\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|d:\\cdac_iacsd\\ms.net\\last day\\mvcdemo\\mvcdemo\\mvcdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|solutionrelative:mvcdemo\\mvcdemo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|d:\\cdac_iacsd\\ms.net\\last day\\mvcdemo\\mvcdemo\\models\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|solutionrelative:mvcdemo\\models\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|d:\\cdac_iacsd\\ms.net\\last day\\mvcdemo\\mvcdemo\\views\\shared\\master.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|solutionrelative:mvcdemo\\views\\shared\\master.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|d:\\cdac_iacsd\\ms.net\\last day\\mvcdemo\\mvcdemo\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|solutionrelative:mvcdemo\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|d:\\cdac_iacsd\\ms.net\\last day\\mvcdemo\\mvcdemo\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|solutionrelative:mvcdemo\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|d:\\cdac_iacsd\\ms.net\\last day\\mvcdemo\\mvcdemo\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|solutionrelative:mvcdemo\\views\\home\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|d:\\cdac_iacsd\\ms.net\\last day\\mvcdemo\\mvcdemo\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|solutionrelative:mvcdemo\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|d:\\cdac_iacsd\\ms.net\\last day\\mvcdemo\\mvcdemo\\views\\login\\signin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|solutionrelative:mvcdemo\\views\\login\\signin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|d:\\cdac_iacsd\\ms.net\\last day\\mvcdemo\\mvcdemo\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|solutionrelative:mvcdemo\\views\\home\\contact.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|d:\\cdac_iacsd\\ms.net\\last day\\mvcdemo\\mvcdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|solutionrelative:mvcdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|d:\\cdac_iacsd\\ms.net\\last day\\mvcdemo\\mvcdemo\\models\\loginuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|solutionrelative:mvcdemo\\models\\loginuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|d:\\cdac_iacsd\\ms.net\\last day\\mvcdemo\\mvcdemo\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6CCB9989-B392-4481-803F-A21549E38967}|MVCDemo\\MVCDemo.csproj|solutionrelative:mvcdemo\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "MVCDemo\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "MVCDemo\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T04:15:30.605Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Master.cshtml",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Views\\Shared\\Master.cshtml",
+              "RelativeDocumentMoniker": "MVCDemo\\Views\\Shared\\Master.cshtml",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Views\\Shared\\Master.cshtml",
+              "RelativeToolTip": "MVCDemo\\Views\\Shared\\Master.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T04:03:02.045Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Views\\Home\\Create.cshtml",
+              "RelativeDocumentMoniker": "MVCDemo\\Views\\Home\\Create.cshtml",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Views\\Home\\Create.cshtml",
+              "RelativeToolTip": "MVCDemo\\Views\\Home\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T06:57:10.209Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "MVCDemo\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "MVCDemo\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T04:24:23.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MVCDemo.csproj",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\MVCDemo.csproj",
+              "RelativeDocumentMoniker": "MVCDemo\\MVCDemo.csproj",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\MVCDemo.csproj",
+              "RelativeToolTip": "MVCDemo\\MVCDemo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-15T04:17:39.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LogFilter.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Filters\\LogFilter.cs",
+              "RelativeDocumentMoniker": "MVCDemo\\Filters\\LogFilter.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Filters\\LogFilter.cs",
+              "RelativeToolTip": "MVCDemo\\Filters\\LogFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T10:23:20.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FileLogger.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Logger\\FileLogger.cs",
+              "RelativeDocumentMoniker": "MVCDemo\\Logger\\FileLogger.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Logger\\FileLogger.cs",
+              "RelativeToolTip": "MVCDemo\\Logger\\FileLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwBMAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T10:24:28.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AuthFilter.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Filters\\AuthFilter.cs",
+              "RelativeDocumentMoniker": "MVCDemo\\Filters\\AuthFilter.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Filters\\AuthFilter.cs",
+              "RelativeToolTip": "MVCDemo\\Filters\\AuthFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T04:18:13.864Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVCDemo\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVCDemo\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T03:57:40.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Contact.cshtml",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Views\\Home\\Contact.cshtml",
+              "RelativeDocumentMoniker": "MVCDemo\\Views\\Home\\Contact.cshtml",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Views\\Home\\Contact.cshtml",
+              "RelativeToolTip": "MVCDemo\\Views\\Home\\Contact.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T04:17:26.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentViewModel.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Models\\StudentViewModel.cs",
+              "RelativeDocumentMoniker": "MVCDemo\\Models\\StudentViewModel.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Models\\StudentViewModel.cs",
+              "RelativeToolTip": "MVCDemo\\Models\\StudentViewModel.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAgwHIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T06:05:31.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SignIn.cshtml",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Views\\Login\\SignIn.cshtml",
+              "RelativeDocumentMoniker": "MVCDemo\\Views\\Login\\SignIn.cshtml",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Views\\Login\\SignIn.cshtml",
+              "RelativeToolTip": "MVCDemo\\Views\\Login\\SignIn.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T04:32:51.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "MVCDemo\\Models\\Student.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Models\\Student.cs",
+              "RelativeToolTip": "MVCDemo\\Models\\Student.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAewB4AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T05:57:03.794Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Views\\Home\\Edit.cshtml",
+              "RelativeDocumentMoniker": "MVCDemo\\Views\\Home\\Edit.cshtml",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Views\\Home\\Edit.cshtml",
+              "RelativeToolTip": "MVCDemo\\Views\\Home\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T09:17:21.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Program.cs",
+              "RelativeDocumentMoniker": "MVCDemo\\Program.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Program.cs",
+              "RelativeToolTip": "MVCDemo\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T04:30:36.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "MVCDemo\\Views\\Home\\About.cshtml",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "MVCDemo\\Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-15T04:16:17.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "LoginUser.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Models\\LoginUser.cs",
+              "RelativeDocumentMoniker": "MVCDemo\\Models\\LoginUser.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day\\MVCDemo\\MVCDemo\\Models\\LoginUser.cs",
+              "RelativeToolTip": "MVCDemo\\Models\\LoginUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T04:24:50.109Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

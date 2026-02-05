@@ -1,0 +1,45 @@
+﻿@model List<ActorsManagement.Models.Artist>
+
+@{
+    Layout = "~/Views/Shared/Master.cshtml";
+}
+
+
+<div>
+
+    <table border="1px solid black">
+        <thead>
+            <tr>
+                <td>Artist Id</td>
+                <td>Name</td>
+                <td>Email</td>
+                <td>Contact</td>
+                <td>Birth Date</td>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach(var a in Model)
+            {
+                <tr>
+                    <td>@a.ArtistId</td>
+                    <td>@a.Name</td>
+                    <td>@a.Email</td>
+                    <td>@a.Contact</td>
+                    <td>@a.Date</td>
+
+                    <td>
+                        <a href="/Home/Edit/@a.ArtistId">Edit</a>
+                    </td>
+
+                    <td>
+                        <a href="/Home/Delete/@a.ArtistId">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+</div>
+
+

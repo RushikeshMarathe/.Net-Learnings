@@ -1,0 +1,24 @@
+﻿
+
+@{
+
+    Layout = "~/Views/Shared/Master.cshtml";
+}
+
+<div>
+
+    <form method="post" action="/Home/Create">
+
+        Name:<input type="text" name="Name" />
+<span style="color:red">@Html.ValidationMessage("Name")</span>
+        Email:<input type="text" name="Email" />
+        <span style="color:red">@Html.ValidationMessage("Email")</span>
+        Contact:<input type="text" name="Contact" />
+        <span style="color:red">@Html.ValidationMessage("Contact")</span>
+
+        <input type="submit" value="Add NEw Artist"/>
+
+    </form>
+
+</div>
+

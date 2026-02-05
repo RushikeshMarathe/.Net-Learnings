@@ -1,0 +1,14 @@
+D:\CDAC_IACSD\MS.Net\Day5\06DemoFileIO\bin\Debug\net6.0\06DemoFileIO.exe
+D:\CDAC_IACSD\MS.Net\Day5\06DemoFileIO\bin\Debug\net6.0\06DemoFileIO.deps.json
+D:\CDAC_IACSD\MS.Net\Day5\06DemoFileIO\bin\Debug\net6.0\06DemoFileIO.runtimeconfig.json
+D:\CDAC_IACSD\MS.Net\Day5\06DemoFileIO\bin\Debug\net6.0\06DemoFileIO.dll
+D:\CDAC_IACSD\MS.Net\Day5\06DemoFileIO\bin\Debug\net6.0\06DemoFileIO.pdb
+D:\CDAC_IACSD\MS.Net\Day5\06DemoFileIO\obj\Debug\net6.0\06DemoFileIO.GeneratedMSBuildEditorConfig.editorconfig
+D:\CDAC_IACSD\MS.Net\Day5\06DemoFileIO\obj\Debug\net6.0\06DemoFileIO.AssemblyInfoInputs.cache
+D:\CDAC_IACSD\MS.Net\Day5\06DemoFileIO\obj\Debug\net6.0\06DemoFileIO.AssemblyInfo.cs
+D:\CDAC_IACSD\MS.Net\Day5\06DemoFileIO\obj\Debug\net6.0\06DemoFileIO.csproj.CoreCompileInputs.cache
+D:\CDAC_IACSD\MS.Net\Day5\06DemoFileIO\obj\Debug\net6.0\06DemoFileIO.dll
+D:\CDAC_IACSD\MS.Net\Day5\06DemoFileIO\obj\Debug\net6.0\refint\06DemoFileIO.dll
+D:\CDAC_IACSD\MS.Net\Day5\06DemoFileIO\obj\Debug\net6.0\06DemoFileIO.pdb
+D:\CDAC_IACSD\MS.Net\Day5\06DemoFileIO\obj\Debug\net6.0\06DemoFileIO.genruntimeconfig.cache
+D:\CDAC_IACSD\MS.Net\Day5\06DemoFileIO\obj\Debug\net6.0\ref\06DemoFileIO.dll

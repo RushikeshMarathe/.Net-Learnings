@@ -1,0 +1,30 @@
+﻿
+@{
+    Layout = "~/Views/Shared/Master.cshtml";
+}
+
+
+
+<div>
+    <form method="post" action="/Home/Create">
+        Name : <input type="text" name="Name" />
+        <span style="color:red">@Html.ValidationMessage("Name")</span>
+        <br/>
+
+        Email : <input type="email" name="Email" />
+        <span style="color:red">@Html.ValidationMessage("Email")</span>
+
+        <br />
+
+        Contact : <input type="text" name="Contact" />
+        <span style="color:red">@Html.ValidationMessage("Contact")</span>
+
+        <br />
+
+        Date : <input type="datetime" name="Date" />
+        <br />
+
+        <input type="submit" value="create"/>
+
+    </form>
+</div>

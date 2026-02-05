@@ -1,0 +1,11 @@
+D:\CDAC_IACSD\MS.Net\Day5\DBOpsLib\bin\Debug\net8.0\DBOpsLib.deps.json
+D:\CDAC_IACSD\MS.Net\Day5\DBOpsLib\bin\Debug\net8.0\DBOpsLib.dll
+D:\CDAC_IACSD\MS.Net\Day5\DBOpsLib\bin\Debug\net8.0\DBOpsLib.pdb
+D:\CDAC_IACSD\MS.Net\Day5\DBOpsLib\obj\Debug\net8.0\DBOpsLib.GeneratedMSBuildEditorConfig.editorconfig
+D:\CDAC_IACSD\MS.Net\Day5\DBOpsLib\obj\Debug\net8.0\DBOpsLib.AssemblyInfoInputs.cache
+D:\CDAC_IACSD\MS.Net\Day5\DBOpsLib\obj\Debug\net8.0\DBOpsLib.AssemblyInfo.cs
+D:\CDAC_IACSD\MS.Net\Day5\DBOpsLib\obj\Debug\net8.0\DBOpsLib.csproj.CoreCompileInputs.cache
+D:\CDAC_IACSD\MS.Net\Day5\DBOpsLib\obj\Debug\net8.0\DBOpsLib.dll
+D:\CDAC_IACSD\MS.Net\Day5\DBOpsLib\obj\Debug\net8.0\refint\DBOpsLib.dll
+D:\CDAC_IACSD\MS.Net\Day5\DBOpsLib\obj\Debug\net8.0\DBOpsLib.pdb
+D:\CDAC_IACSD\MS.Net\Day5\DBOpsLib\obj\Debug\net8.0\ref\DBOpsLib.dll

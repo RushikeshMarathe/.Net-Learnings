@@ -1,0 +1,269 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|d:\\cdac_iacsd\\ms.net\\last day study\\student\\actorsmanagement\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|solutionrelative:actorsmanagement\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|d:\\cdac_iacsd\\ms.net\\last day study\\student\\actorsmanagement\\filters\\authfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|solutionrelative:actorsmanagement\\filters\\authfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|d:\\cdac_iacsd\\ms.net\\last day study\\student\\actorsmanagement\\filters\\logfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|solutionrelative:actorsmanagement\\filters\\logfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|d:\\cdac_iacsd\\ms.net\\last day study\\student\\actorsmanagement\\logger\\filelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|solutionrelative:actorsmanagement\\logger\\filelogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|d:\\cdac_iacsd\\ms.net\\last day study\\student\\actorsmanagement\\views\\login\\signin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|solutionrelative:actorsmanagement\\views\\login\\signin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|d:\\cdac_iacsd\\ms.net\\last day study\\student\\actorsmanagement\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|solutionrelative:actorsmanagement\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|d:\\cdac_iacsd\\ms.net\\last day study\\student\\actorsmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|solutionrelative:actorsmanagement\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/Artist/True/SqlTable/dbo.Artist.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|d:\\cdac_iacsd\\ms.net\\last day study\\student\\actorsmanagement\\models\\actordal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|solutionrelative:actorsmanagement\\models\\actordal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|d:\\cdac_iacsd\\ms.net\\last day study\\student\\actorsmanagement\\models\\artist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|solutionrelative:actorsmanagement\\models\\artist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|d:\\cdac_iacsd\\ms.net\\last day study\\student\\actorsmanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|solutionrelative:actorsmanagement\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|d:\\cdac_iacsd\\ms.net\\last day study\\student\\actorsmanagement\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|solutionrelative:actorsmanagement\\views\\home\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|d:\\cdac_iacsd\\ms.net\\last day study\\student\\actorsmanagement\\actorsmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|solutionrelative:actorsmanagement\\actorsmanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|d:\\cdac_iacsd\\ms.net\\last day study\\student\\actorsmanagement\\views\\shared\\master.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|solutionrelative:actorsmanagement\\views\\shared\\master.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|d:\\cdac_iacsd\\ms.net\\last day study\\student\\actorsmanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB124867-2A13-48C0-95EA-D07B5C6BB365}|ActorsManagement\\ActorsManagement.csproj|solutionrelative:actorsmanagement\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Models\\User.cs",
+              "RelativeDocumentMoniker": "ActorsManagement\\Models\\User.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Models\\User.cs",
+              "RelativeToolTip": "ActorsManagement\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:04:12.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SignIn.cshtml",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Views\\Login\\SignIn.cshtml",
+              "RelativeDocumentMoniker": "ActorsManagement\\Views\\Login\\SignIn.cshtml",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Views\\Login\\SignIn.cshtml",
+              "RelativeToolTip": "ActorsManagement\\Views\\Login\\SignIn.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T09:01:57.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ActorsManagement",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\ActorsManagement.csproj",
+              "RelativeDocumentMoniker": "ActorsManagement\\ActorsManagement.csproj",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\ActorsManagement.csproj",
+              "RelativeToolTip": "ActorsManagement\\ActorsManagement.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-16T08:57:14.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "ActorsManagement\\Controllers\\LoginController.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "ActorsManagement\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:01:33.31Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthFilter.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Filters\\AuthFilter.cs",
+              "RelativeDocumentMoniker": "ActorsManagement\\Filters\\AuthFilter.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Filters\\AuthFilter.cs",
+              "RelativeToolTip": "ActorsManagement\\Filters\\AuthFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:57:47.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FileLogger.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Logger\\FileLogger.cs",
+              "RelativeDocumentMoniker": "ActorsManagement\\Logger\\FileLogger.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Logger\\FileLogger.cs",
+              "RelativeToolTip": "ActorsManagement\\Logger\\FileLogger.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwCIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:44:23.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "dbo.Artist [Data]",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_LocalDB__MSSQLLocalDB/Artist/True/SqlTable/dbo.Artist.sql",
+              "ToolTip": "dbo.Artist [Data]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-16T09:12:41.039Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Program.cs",
+              "RelativeDocumentMoniker": "ActorsManagement\\Program.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Program.cs",
+              "RelativeToolTip": "ActorsManagement\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:15:25.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LogFilter.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Filters\\LogFilter.cs",
+              "RelativeDocumentMoniker": "ActorsManagement\\Filters\\LogFilter.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Filters\\LogFilter.cs",
+              "RelativeToolTip": "ActorsManagement\\Filters\\LogFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T08:42:09.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ActorsManagement\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ActorsManagement\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAuwEEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T05:39:34.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Artist.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Models\\Artist.cs",
+              "RelativeDocumentMoniker": "ActorsManagement\\Models\\Artist.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Models\\Artist.cs",
+              "RelativeToolTip": "ActorsManagement\\Models\\Artist.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T05:10:03.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ActorDAL.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Models\\ActorDAL.cs",
+              "RelativeDocumentMoniker": "ActorsManagement\\Models\\ActorDAL.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Models\\ActorDAL.cs",
+              "RelativeToolTip": "ActorsManagement\\Models\\ActorDAL.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAiwFkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T05:15:34.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Master.cshtml",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Views\\Shared\\Master.cshtml",
+              "RelativeDocumentMoniker": "ActorsManagement\\Views\\Shared\\Master.cshtml",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Views\\Shared\\Master.cshtml",
+              "RelativeToolTip": "ActorsManagement\\Views\\Shared\\Master.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T06:22:15.723Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Views\\Home\\Create.cshtml",
+              "RelativeDocumentMoniker": "ActorsManagement\\Views\\Home\\Create.cshtml",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Views\\Home\\Create.cshtml",
+              "RelativeToolTip": "ActorsManagement\\Views\\Home\\Create.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T06:14:51.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ActorsManagement\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Last Day Study\\Student\\ActorsManagement\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ActorsManagement\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T05:41:59.085Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

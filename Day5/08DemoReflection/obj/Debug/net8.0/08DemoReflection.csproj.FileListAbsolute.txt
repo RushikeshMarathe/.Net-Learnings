@@ -1,0 +1,14 @@
+D:\CDAC_IACSD\MS.Net\Day5\08DemoReflection\bin\Debug\net8.0\08DemoReflection.exe
+D:\CDAC_IACSD\MS.Net\Day5\08DemoReflection\bin\Debug\net8.0\08DemoReflection.deps.json
+D:\CDAC_IACSD\MS.Net\Day5\08DemoReflection\bin\Debug\net8.0\08DemoReflection.runtimeconfig.json
+D:\CDAC_IACSD\MS.Net\Day5\08DemoReflection\bin\Debug\net8.0\08DemoReflection.dll
+D:\CDAC_IACSD\MS.Net\Day5\08DemoReflection\bin\Debug\net8.0\08DemoReflection.pdb
+D:\CDAC_IACSD\MS.Net\Day5\08DemoReflection\obj\Debug\net8.0\08DemoReflection.GeneratedMSBuildEditorConfig.editorconfig
+D:\CDAC_IACSD\MS.Net\Day5\08DemoReflection\obj\Debug\net8.0\08DemoReflection.AssemblyInfoInputs.cache
+D:\CDAC_IACSD\MS.Net\Day5\08DemoReflection\obj\Debug\net8.0\08DemoReflection.AssemblyInfo.cs
+D:\CDAC_IACSD\MS.Net\Day5\08DemoReflection\obj\Debug\net8.0\08DemoReflection.csproj.CoreCompileInputs.cache
+D:\CDAC_IACSD\MS.Net\Day5\08DemoReflection\obj\Debug\net8.0\08DemoReflection.dll
+D:\CDAC_IACSD\MS.Net\Day5\08DemoReflection\obj\Debug\net8.0\refint\08DemoReflection.dll
+D:\CDAC_IACSD\MS.Net\Day5\08DemoReflection\obj\Debug\net8.0\08DemoReflection.pdb
+D:\CDAC_IACSD\MS.Net\Day5\08DemoReflection\obj\Debug\net8.0\08DemoReflection.genruntimeconfig.cache
+D:\CDAC_IACSD\MS.Net\Day5\08DemoReflection\obj\Debug\net8.0\ref\08DemoReflection.dll

@@ -1,0 +1,11 @@
+D:\CDAC_IACSD\MS.Net\Day12\LoggerLib\bin\Debug\net8.0\LoggerLib.deps.json
+D:\CDAC_IACSD\MS.Net\Day12\LoggerLib\bin\Debug\net8.0\LoggerLib.dll
+D:\CDAC_IACSD\MS.Net\Day12\LoggerLib\bin\Debug\net8.0\LoggerLib.pdb
+D:\CDAC_IACSD\MS.Net\Day12\LoggerLib\obj\Debug\net8.0\LoggerLib.GeneratedMSBuildEditorConfig.editorconfig
+D:\CDAC_IACSD\MS.Net\Day12\LoggerLib\obj\Debug\net8.0\LoggerLib.AssemblyInfoInputs.cache
+D:\CDAC_IACSD\MS.Net\Day12\LoggerLib\obj\Debug\net8.0\LoggerLib.AssemblyInfo.cs
+D:\CDAC_IACSD\MS.Net\Day12\LoggerLib\obj\Debug\net8.0\LoggerLib.csproj.CoreCompileInputs.cache
+D:\CDAC_IACSD\MS.Net\Day12\LoggerLib\obj\Debug\net8.0\LoggerLib.dll
+D:\CDAC_IACSD\MS.Net\Day12\LoggerLib\obj\Debug\net8.0\refint\LoggerLib.dll
+D:\CDAC_IACSD\MS.Net\Day12\LoggerLib\obj\Debug\net8.0\LoggerLib.pdb
+D:\CDAC_IACSD\MS.Net\Day12\LoggerLib\obj\Debug\net8.0\ref\LoggerLib.dll

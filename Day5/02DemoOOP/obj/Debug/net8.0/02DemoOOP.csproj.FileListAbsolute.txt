@@ -1,0 +1,14 @@
+D:\CDAC_IACSD\MS.Net\Day5\02DemoOOP\bin\Debug\net8.0\02DemoOOP.exe
+D:\CDAC_IACSD\MS.Net\Day5\02DemoOOP\bin\Debug\net8.0\02DemoOOP.deps.json
+D:\CDAC_IACSD\MS.Net\Day5\02DemoOOP\bin\Debug\net8.0\02DemoOOP.runtimeconfig.json
+D:\CDAC_IACSD\MS.Net\Day5\02DemoOOP\bin\Debug\net8.0\02DemoOOP.dll
+D:\CDAC_IACSD\MS.Net\Day5\02DemoOOP\bin\Debug\net8.0\02DemoOOP.pdb
+D:\CDAC_IACSD\MS.Net\Day5\02DemoOOP\obj\Debug\net8.0\02DemoOOP.GeneratedMSBuildEditorConfig.editorconfig
+D:\CDAC_IACSD\MS.Net\Day5\02DemoOOP\obj\Debug\net8.0\02DemoOOP.AssemblyInfoInputs.cache
+D:\CDAC_IACSD\MS.Net\Day5\02DemoOOP\obj\Debug\net8.0\02DemoOOP.AssemblyInfo.cs
+D:\CDAC_IACSD\MS.Net\Day5\02DemoOOP\obj\Debug\net8.0\02DemoOOP.csproj.CoreCompileInputs.cache
+D:\CDAC_IACSD\MS.Net\Day5\02DemoOOP\obj\Debug\net8.0\02DemoOOP.dll
+D:\CDAC_IACSD\MS.Net\Day5\02DemoOOP\obj\Debug\net8.0\refint\02DemoOOP.dll
+D:\CDAC_IACSD\MS.Net\Day5\02DemoOOP\obj\Debug\net8.0\02DemoOOP.pdb
+D:\CDAC_IACSD\MS.Net\Day5\02DemoOOP\obj\Debug\net8.0\02DemoOOP.genruntimeconfig.cache
+D:\CDAC_IACSD\MS.Net\Day5\02DemoOOP\obj\Debug\net8.0\ref\02DemoOOP.dll

@@ -1,0 +1,22 @@
+﻿
+@{
+    Layout = "~/Views/Shared/Master.cshtml";
+}
+
+
+
+
+
+<div>
+    <form method="post" action="/Login/SignIn">
+        Name : <input type="text" name="UserName" />
+        <span style="color:red">@Html.ValidationMessage("UserName")</span>
+        <br />
+
+        Email : <input type="password" name="Password" />
+        <span style="color:red">@Html.ValidationMessage("Password")</span>
+
+
+        <input type="submit" value="Submit" />
+    </form>
+</div>

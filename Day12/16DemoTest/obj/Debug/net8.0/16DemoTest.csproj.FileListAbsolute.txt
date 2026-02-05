@@ -1,0 +1,14 @@
+D:\CDAC_IACSD\MS.Net\Day12\16DemoTest\bin\Debug\net8.0\16DemoTest.exe
+D:\CDAC_IACSD\MS.Net\Day12\16DemoTest\bin\Debug\net8.0\16DemoTest.deps.json
+D:\CDAC_IACSD\MS.Net\Day12\16DemoTest\bin\Debug\net8.0\16DemoTest.runtimeconfig.json
+D:\CDAC_IACSD\MS.Net\Day12\16DemoTest\bin\Debug\net8.0\16DemoTest.dll
+D:\CDAC_IACSD\MS.Net\Day12\16DemoTest\bin\Debug\net8.0\16DemoTest.pdb
+D:\CDAC_IACSD\MS.Net\Day12\16DemoTest\obj\Debug\net8.0\16DemoTest.GeneratedMSBuildEditorConfig.editorconfig
+D:\CDAC_IACSD\MS.Net\Day12\16DemoTest\obj\Debug\net8.0\16DemoTest.AssemblyInfoInputs.cache
+D:\CDAC_IACSD\MS.Net\Day12\16DemoTest\obj\Debug\net8.0\16DemoTest.AssemblyInfo.cs
+D:\CDAC_IACSD\MS.Net\Day12\16DemoTest\obj\Debug\net8.0\16DemoTest.csproj.CoreCompileInputs.cache
+D:\CDAC_IACSD\MS.Net\Day12\16DemoTest\obj\Debug\net8.0\16DemoTest.dll
+D:\CDAC_IACSD\MS.Net\Day12\16DemoTest\obj\Debug\net8.0\refint\16DemoTest.dll
+D:\CDAC_IACSD\MS.Net\Day12\16DemoTest\obj\Debug\net8.0\16DemoTest.pdb
+D:\CDAC_IACSD\MS.Net\Day12\16DemoTest\obj\Debug\net8.0\16DemoTest.genruntimeconfig.cache
+D:\CDAC_IACSD\MS.Net\Day12\16DemoTest\obj\Debug\net8.0\ref\16DemoTest.dll

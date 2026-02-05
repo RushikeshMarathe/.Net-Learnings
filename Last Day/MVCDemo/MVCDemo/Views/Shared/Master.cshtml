@@ -1,0 +1,29 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <title>@ViewBag.Title</title>
+    <link href="~/lib/bootstrap/dist/css/bootstrap.min.css" rel="stylesheet"></link>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.min.js"></script>
+</head>
+<body class="container">
+    <img src="~/lib/logo.webp" style="height:100px; width:100px" />
+    <hr />
+    <div style="float: right; font-size: medium; font-weight:bolder">
+        Welcome @ViewBag.UserName
+    </div>
+    <br />
+    <a href="/Home/Index" class="btn btn-info">Home</a>
+    <a href="/Home/About" class="btn btn-info">About Us</a>
+    <a href="/Home/Contact" class="btn btn-info">Contact Us</a>
+    <hr />
+    <br />
+
+    <div>
+        @RenderBody()
+    </div>
+    <br />
+    <hr />
+    <centre><h6>Developed By IACSD Students. 2025</h6></centre>
+</body>
+</html>

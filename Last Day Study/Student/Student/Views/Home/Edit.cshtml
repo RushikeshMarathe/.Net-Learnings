@@ -1,0 +1,24 @@
+﻿@model Student.Models.Artist;
+
+@{
+
+    Layout = "~/Views/Shared/Master.cshtml";
+}
+
+<div>
+
+    <form method="post" action="/Home/Edit">
+         <input  type="hidden" name="No" value="@Model.No"/>
+        Name:<input type="text" name="Name" value="@Model.Name" />
+        <span style="color:red">@Html.ValidationMessage("Name")</span>
+        Email:<input type="text" name="Email" value="@Model.Email" />
+        <span style="color:red">@Html.ValidationMessage("Email")</span>
+        Contact:<input type="text" name="Contact" value="@Model.Contact"/>
+        <span style="color:red">@Html.ValidationMessage("Contact")</span>
+        <input type="submit" value="Update Artist" />
+
+    </form>
+
+
+</div>
+

@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "1DLe2CX+chs=",
+  "success": false,
+  "projectFilePath": "D:\\CDAC_IACSD\\MS.Net\\Day2\\IACSDDemos\\DemoHelloWorld\\DemoHelloWorld.csproj",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "NU1105",
+      "level": "Error",
+      "message": "Unable to find project information for 'D:\\CDAC_IACSD\\MS.Net\\Day2\\IACSDDemos\\MathLib\\MathLib.csproj'. If you are using Visual Studio, this may be because the project is unloaded or not part of the current solution so run a restore from the command-line. Otherwise, the project file may be invalid or missing targets required for restore.",
+      "projectPath": "D:\\CDAC_IACSD\\MS.Net\\Day2\\IACSDDemos\\DemoHelloWorld\\DemoHelloWorld.csproj",
+      "filePath": "D:\\CDAC_IACSD\\MS.Net\\Day2\\IACSDDemos\\DemoHelloWorld\\DemoHelloWorld.csproj",
+      "libraryId": "D:\\CDAC_IACSD\\MS.Net\\Day2\\IACSDDemos\\MathLib\\MathLib.csproj",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

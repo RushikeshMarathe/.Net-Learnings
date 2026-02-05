@@ -1,0 +1,69 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\CDAC_IACSD\\MS.Net\\Day12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4CA7E14D-2E81-4184-AF41-8920ACE59617}|10DemoFeatures\\10DemoFeatures.csproj|d:\\cdac_iacsd\\ms.net\\day12\\10demofeatures\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4CA7E14D-2E81-4184-AF41-8920ACE59617}|10DemoFeatures\\10DemoFeatures.csproj|solutionrelative:10demofeatures\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{10C8DCCD-74E0-4E5B-A78C-5F59D25FE93A}|07DBOpsWithLog\\07DBOpsWithLog.csproj|d:\\cdac_iacsd\\ms.net\\day12\\07dbopswithlog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{10C8DCCD-74E0-4E5B-A78C-5F59D25FE93A}|07DBOpsWithLog\\07DBOpsWithLog.csproj|solutionrelative:07dbopswithlog\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{294D16E7-8F81-4B08-A5ED-A5AB34B0EF17}|DBOpsLib\\DBOpsLib.csproj|d:\\cdac_iacsd\\ms.net\\day12\\dbopslib\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{294D16E7-8F81-4B08-A5ED-A5AB34B0EF17}|DBOpsLib\\DBOpsLib.csproj|solutionrelative:dbopslib\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Day12\\10DemoFeatures\\Program.cs",
+              "RelativeDocumentMoniker": "10DemoFeatures\\Program.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Day12\\10DemoFeatures\\Program.cs",
+              "RelativeToolTip": "10DemoFeatures\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T06:17:46.507Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Day12\\DBOpsLib\\Class1.cs",
+              "RelativeDocumentMoniker": "DBOpsLib\\Class1.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Day12\\DBOpsLib\\Class1.cs",
+              "RelativeToolTip": "DBOpsLib\\Class1.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T06:03:31.551Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\CDAC_IACSD\\MS.Net\\Day12\\07DBOpsWithLog\\Program.cs",
+              "RelativeDocumentMoniker": "07DBOpsWithLog\\Program.cs",
+              "ToolTip": "D:\\CDAC_IACSD\\MS.Net\\Day12\\07DBOpsWithLog\\Program.cs",
+              "RelativeToolTip": "07DBOpsWithLog\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-14T05:52:09.478Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

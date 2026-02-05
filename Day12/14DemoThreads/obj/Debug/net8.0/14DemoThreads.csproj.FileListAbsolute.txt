@@ -1,0 +1,14 @@
+D:\CDAC_IACSD\MS.Net\Day12\14DemoThreads\obj\Debug\net8.0\14DemoThreads.GeneratedMSBuildEditorConfig.editorconfig
+D:\CDAC_IACSD\MS.Net\Day12\14DemoThreads\obj\Debug\net8.0\14DemoThreads.AssemblyInfoInputs.cache
+D:\CDAC_IACSD\MS.Net\Day12\14DemoThreads\obj\Debug\net8.0\14DemoThreads.AssemblyInfo.cs
+D:\CDAC_IACSD\MS.Net\Day12\14DemoThreads\obj\Debug\net8.0\14DemoThreads.csproj.CoreCompileInputs.cache
+D:\CDAC_IACSD\MS.Net\Day12\14DemoThreads\bin\Debug\net8.0\14DemoThreads.exe
+D:\CDAC_IACSD\MS.Net\Day12\14DemoThreads\bin\Debug\net8.0\14DemoThreads.deps.json
+D:\CDAC_IACSD\MS.Net\Day12\14DemoThreads\bin\Debug\net8.0\14DemoThreads.runtimeconfig.json
+D:\CDAC_IACSD\MS.Net\Day12\14DemoThreads\bin\Debug\net8.0\14DemoThreads.dll
+D:\CDAC_IACSD\MS.Net\Day12\14DemoThreads\bin\Debug\net8.0\14DemoThreads.pdb
+D:\CDAC_IACSD\MS.Net\Day12\14DemoThreads\obj\Debug\net8.0\14DemoThreads.dll
+D:\CDAC_IACSD\MS.Net\Day12\14DemoThreads\obj\Debug\net8.0\refint\14DemoThreads.dll
+D:\CDAC_IACSD\MS.Net\Day12\14DemoThreads\obj\Debug\net8.0\14DemoThreads.pdb
+D:\CDAC_IACSD\MS.Net\Day12\14DemoThreads\obj\Debug\net8.0\14DemoThreads.genruntimeconfig.cache
+D:\CDAC_IACSD\MS.Net\Day12\14DemoThreads\obj\Debug\net8.0\ref\14DemoThreads.dll
